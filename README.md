@@ -1,0 +1,1 @@
+# AntiClipboard-Hijack
